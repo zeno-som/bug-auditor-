@@ -1,0 +1,8 @@
+{
+  "name": "BugAuditor AI",
+  "description": "An autonomous neuro-symbolic bug-auditing agent that maps repositories, proves bugs with fail-first tests, and delivers bi-directionally verified patches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
